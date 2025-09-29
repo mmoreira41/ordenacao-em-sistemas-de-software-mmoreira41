@@ -1,1 +1,6 @@
-# ordenacao-em-sistemas-de-software-mmoreira41
+# AED-II: Revisão e nivelamento
+Atividade revisão e nivelamento em AED-II, abordando recursividade, programação orientada por objetos e uso de arquivos texto.
+
+## Alunos integrantes da equipe
+
+* Nome completo do aluno 1
